@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Tables](#Tables)
-2. [Contact Me](#Contact-Me)
+2. [Video](#Video-Example)
+3. [Contact Me](#Contact-Me)
 
 # Tables
 
@@ -27,7 +28,7 @@ Here is my table.
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
 
-## Heading two
+# Video Example
 
 ### Contact Me
 
