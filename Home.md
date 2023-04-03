@@ -21,6 +21,8 @@ Here is my table.
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
+
+
 # Video Example
 
 <div align="left">
@@ -28,6 +30,8 @@ Here is my table.
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
+
+
 
 ### Contact Me
 
