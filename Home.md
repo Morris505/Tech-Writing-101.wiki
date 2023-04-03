@@ -1,8 +1,8 @@
 # Table of Contents
-1. [My Topic Title](#Heading-One)
-2. [My topic subtitle](#my-topic-subtitle)
+1. [Tables](#Tables)
+2. [Contact Me](#Contact-Me)
 
-# Heading One
+# Tables
 
 Here is my table.
 
@@ -10,7 +10,7 @@ Here is my table.
 --- | --- | ---
 |First Name|Middle Name|Last Name| 
 
-<h1>MY TITLE 1</h1>
+<h1>MY Info Table</h1>
 
 | **Information type** | **Description** |
  --- | ---
@@ -23,7 +23,7 @@ Here is my table.
 
 ## Heading two
 
-### Heading Three
+### Contact Me
 
 Welcome to the Tech-Writing-101 wiki!
 
