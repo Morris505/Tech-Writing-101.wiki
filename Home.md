@@ -23,3 +23,6 @@ Here is my table.
 ### Heading Three
 
 Welcome to the Tech-Writing-101 wiki!
+
+[Note for William](morris.wm@comcast.net)
+
